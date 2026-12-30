@@ -2,4 +2,4 @@
 
 ## 2026-12
 
-- First version: 4 endpoints from the December 2026 run.
+- First version: 287 endpoints from the December 2026 run.

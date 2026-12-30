@@ -1,27 +1,29 @@
 {
- "repo": "4-ecuador-apis-for-agents-by-agentpopulation",
+ "repo": "280-ecuador-apis-for-agents-by-agentpopulation",
  "title": "Ecuador API endpoints",
  "kind": "country",
  "snapshot": "2026-12",
  "run": "December 2026 run",
- "rows": 4,
- "unique_urls": 4,
- "services": 1,
+ "rows": 287,
+ "unique_urls": 287,
+ "services": 19,
  "formats": {
-  "geojson": 4
+  "geojson": 4,
+  "json": 283
  },
  "categories": {
+  "Navigation & Geo/Maps": 283,
   "Government & Open Data": 4
  },
  "tested_range": {
   "min": "2026-12-25",
-  "max": "2026-12-25"
+  "max": "2026-12-30"
  },
  "selection_rule": "rows where `country` is `EC` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
  "files": [
   {
    "name": "data/Ecuador_API_Endpoints_AgentPopulation_part01.csv.gz",
-   "rows": 4
+   "rows": 287
   }
  ],
  "run_totals": {

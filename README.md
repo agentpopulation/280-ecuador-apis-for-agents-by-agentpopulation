@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Ecuador: 4 API endpoints for AI agents. agentpopulation.com."></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Ecuador: 287 API endpoints for AI agents. agentpopulation.com."></p>
 
 # Ecuador API endpoints
 
-**4 API endpoints that answered a keyless GET with a data body in the December 2026 run.** From 1 services. Part of [AgentPopulation](https://agentpopulation.com).
+**287 API endpoints that answered a keyless GET with a data body in the December 2026 run.** From 19 services. Part of [AgentPopulation](https://agentpopulation.com).
 
 > ⭐ **If this list saves you time, please star this repository.** Stars are how other builders find it.
 >
@@ -17,21 +17,21 @@ print(len(rows), "endpoints in the sample")
 print(urllib.request.urlopen(rows[0]["url"], timeout=30).read()[:300])
 ```
 
-The sample file holds 4 rows; the `part` files hold all 4.
+The sample file holds 287 rows; the `part` files hold all 287.
 
 Selection rule: rows where `country` is `EC` (the country code of the host, or the region the ArcGIS Online organisation gives for itself).
 
 ## What "passed" means
 
-Between 2026-12-25 and 2026-12-25 (IST), AgentPopulation sent one plain GET to each address, with no key or password, and got HTTP 2xx and a non-empty data body back (JSON, CSV, GeoJSON or XML). Error pages, error messages sent with HTTP 200 and empty results (for example a map layer with no records) are not in this pack; empty results are counted separately. This is a test result for that date, not a promise that the address answers today. Licences, terms, rate limits, accuracy and freshness were not reviewed.
+Between 2026-12-25 and 2026-12-30 (IST), AgentPopulation sent one plain GET to each address, with no key or password, and got HTTP 2xx and a non-empty data body back (JSON, CSV, GeoJSON or XML). Error pages, error messages sent with HTTP 200 and empty results (for example a map layer with no records) are not in this pack; empty results are counted separately. This is a test result for that date, not a promise that the address answers today. Licences, terms, rate limits, accuracy and freshness were not reviewed.
 
 ## Files
 
 | File | Rows |
 |---|---:|
-| `data/Ecuador_API_Endpoints_AgentPopulation_part01.csv.gz` | 4 |
-| `data/Ecuador_API_Endpoints_AgentPopulation_Sample.csv` | 4 |
-| `data/Ecuador_API_Services_AgentPopulation.csv` | 1 |
+| `data/Ecuador_API_Endpoints_AgentPopulation_part01.csv.gz` | 287 |
+| `data/Ecuador_API_Endpoints_AgentPopulation_Sample.csv` | 287 |
+| `data/Ecuador_API_Services_AgentPopulation.csv` | 19 |
 
 Columns: `url, title, service, host, country, category, subcategory, format, tags, last_tested`. `tags` holds `no-key`, the format, and `coursework-org` where the organisation's name points to a school, college or university.
 
@@ -39,14 +39,24 @@ Columns: `url, title, service, host, country, category, subcategory, format, tag
 
 | Service | Host | Endpoints |
 |---|---|---:|
+| ArcGIS organization WR0heBS35BiLFAuA | services9.arcgis.com | 151 |
+| ArcGIS organization LNQOp9d1bu5VZNME | services.arcgis.com | 35 |
+| geovisorm.controlrecursosyenergia.gob.ec | geovisorm.controlrecursosyenergia.gob.ec | 23 |
+| ArcGIS organization 2YA05qh4jhRDhuXH | services9.arcgis.com | 13 |
+| ArcGIS organization tZTCdWNkU1VU0fpv | services6.arcgis.com | 12 |
+| ArcGIS organization 5YklXrbkfkEbilYq | services8.arcgis.com | 8 |
+| ArcGIS organization csQLKpeoUQumugVg | services8.arcgis.com | 8 |
+| ArcGIS organization cLd6F45PvI1WSyDy | services7.arcgis.com | 6 |
+| ArcGIS organization yOSUhh6kzssiV646 | services8.arcgis.com | 6 |
 | wis.inamhi.gob.ec | wis.inamhi.gob.ec | 4 |
 
 ## Examples
 
 - [Discovery metadata](http://wis.inamhi.gob.ec/oapi/collections/discovery-metadata/items?f=json&limit=5) · wis.inamhi.gob.ec · 2026-12-25
-- [Stations](http://wis.inamhi.gob.ec/oapi/collections/stations/items?f=json&limit=5) · wis.inamhi.gob.ec · 2026-12-25
-- [Observations in json format for urn:wmo:md:ec-inamhi:wf0wys](http://wis.inamhi.gob.ec/oapi/collections/urn:wmo:md:ec-inamhi:wf0wys/items?f=json&limit=5) · wis.inamhi.gob.ec · 2026-12-25
-- [Data notifications](http://wis.inamhi.gob.ec/oapi/collections/messages/items?f=json&limit=5) · wis.inamhi.gob.ec · 2026-12-25
+- [sismos ecuador va p (layer 0)](https://services.arcgis.com/LNQOp9d1bu5VZNME/arcgis/rest/services/sismos_ecuador_va_p/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization LNQOp9d1bu5VZNME · 2026-12-30
+- [Provincias (layer 1)](https://services8.arcgis.com/csQLKpeoUQumugVg/arcgis/rest/services/Provincias/FeatureServer/1/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization csQLKpeoUQumugVg · 2026-12-30
+- [SIG CANTON RBBA WFL1 (layer 3)](https://services9.arcgis.com/WR0heBS35BiLFAuA/arcgis/rest/services/SIG_CANTON_RBBA_WFL1/FeatureServer/3/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization WR0heBS35BiLFAuA · 2026-12-30
+- [SIG CANTON RBBA WFL1 (layer 98)](https://services9.arcgis.com/WR0heBS35BiLFAuA/arcgis/rest/services/SIG_CANTON_RBBA_WFL1/FeatureServer/98/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization WR0heBS35BiLFAuA · 2026-12-30
 
 ## Known limits
 
@@ -54,7 +64,7 @@ Columns: `url, title, service, host, country, category, subcategory, format, tag
 - Most rows are map layers on ArcGIS Online, where anyone can publish. Each such row is a whole-layer query that asks for a few records.
 - At most 20,000 addresses per host were tested (per organisation on ArcGIS Online), so large services are not complete.
 - Rows already in earlier AgentPopulation packs may appear here again; overlap between packs is not removed.
-- Formats in this pack: geojson 4.
+- Formats in this pack: json 283, geojson 4.
 
 ## Licence and credit
 
